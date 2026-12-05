@@ -1,0 +1,71 @@
+{
+ "feeds": {
+  "cisa": {
+   "duration_s": 6.6,
+   "last_end": "2026-12-05T19:24:01Z",
+   "last_ok": "2026-12-05T19:24:01Z",
+   "last_published": "2026-12-05T19:24:01Z",
+   "last_start": "2026-12-05T19:23:55Z",
+   "last_start_ts": 1796498635.052241,
+   "last_tail": "",
+   "ok": true,
+   "publish_error": null,
+   "running": false,
+   "runs": 107
+  },
+  "gdeltevents": {
+   "duration_s": 5.2,
+   "last_end": "2026-12-05T19:24:00Z",
+   "last_ok": "2026-12-05T19:24:00Z",
+   "last_published": "2026-12-05T19:24:00Z",
+   "last_start": "2026-12-05T19:23:55Z",
+   "last_start_ts": 1796498635.053686,
+   "last_tail": "",
+   "ok": true,
+   "publish_error": null,
+   "running": false,
+   "runs": 97
+  },
+  "hazards": {
+   "duration_s": 6.2,
+   "failures": 1,
+   "last_end": "2026-12-05T19:24:03Z",
+   "last_ok": "2026-12-05T19:24:03Z",
+   "last_published": "2026-12-05T19:24:03Z",
+   "last_start": "2026-12-05T19:23:56Z",
+   "last_start_ts": 1796498636.8344378,
+   "last_tail": "",
+   "ok": true,
+   "publish_error": null,
+   "running": false,
+   "runs": 107
+  },
+  "travel": {
+   "duration_s": 1.8,
+   "last_end": "2026-12-05T19:23:56Z",
+   "last_ok": "2026-12-05T19:23:56Z",
+   "last_published": "2026-12-05T19:23:56Z",
+   "last_start": "2026-12-05T19:23:55Z",
+   "last_start_ts": 1796498635.0532413,
+   "last_tail": "",
+   "ok": true,
+   "publish_error": null,
+   "running": false,
+   "runs": 107
+  },
+  "vulns": {
+   "duration_s": 3.5,
+   "last_end": "2026-12-05T19:23:58Z",
+   "last_ok": "2026-12-05T19:23:58Z",
+   "last_published": "2026-12-05T19:23:58Z",
+   "last_start": "2026-12-05T19:23:55Z",
+   "last_start_ts": 1796498635.052653,
+   "last_tail": "",
+   "ok": true,
+   "publish_error": null,
+   "running": false,
+   "runs": 107
+  }
+ },
+ "generated_at": "2026-12-05T19:24:03Z"
+}
