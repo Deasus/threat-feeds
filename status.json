@@ -1,0 +1,71 @@
+{
+ "feeds": {
+  "cisa": {
+   "duration_s": 5.7,
+   "last_end": "2026-12-19T06:30:23Z",
+   "last_ok": "2026-12-19T06:30:23Z",
+   "last_published": "2026-12-19T06:30:23Z",
+   "last_start": "2026-12-19T06:30:18Z",
+   "last_start_ts": 1797661818.1871915,
+   "last_tail": "",
+   "ok": true,
+   "publish_error": null,
+   "running": false,
+   "runs": 138
+  },
+  "gdeltevents": {
+   "duration_s": 3.9,
+   "last_end": "2026-12-19T06:30:22Z",
+   "last_ok": "2026-12-19T06:30:22Z",
+   "last_published": "2026-12-19T06:30:22Z",
+   "last_start": "2026-12-19T06:30:18Z",
+   "last_start_ts": 1797661818.1888287,
+   "last_tail": "",
+   "ok": true,
+   "publish_error": null,
+   "running": false,
+   "runs": 128
+  },
+  "hazards": {
+   "duration_s": 181.4,
+   "failures": 4,
+   "last_end": "2026-12-19T06:33:21Z",
+   "last_ok": "2026-12-19T00:42:09Z",
+   "last_published": "2026-12-19T06:33:21Z",
+   "last_start": "2026-12-19T06:30:19Z",
+   "last_start_ts": 1797661819.639666,
+   "last_tail": "2026-12-19T06:33:19Z USGS: 2 significant earthquakes in 7 d\n2026-12-19T06:33:19Z   quakes.json: written (2 items, 2 KB)",
+   "ok": false,
+   "publish_error": null,
+   "running": false,
+   "runs": 138
+  },
+  "travel": {
+   "duration_s": 1.5,
+   "last_end": "2026-12-19T06:30:19Z",
+   "last_ok": "2026-12-19T06:30:19Z",
+   "last_published": "2026-12-19T06:30:19Z",
+   "last_start": "2026-12-19T06:30:18Z",
+   "last_start_ts": 1797661818.1879113,
+   "last_tail": "",
+   "ok": true,
+   "publish_error": null,
+   "running": false,
+   "runs": 138
+  },
+  "vulns": {
+   "duration_s": 2.6,
+   "last_end": "2026-12-19T06:30:20Z",
+   "last_ok": "2026-12-19T06:30:20Z",
+   "last_published": "2026-12-19T06:30:20Z",
+   "last_start": "2026-12-19T06:30:18Z",
+   "last_start_ts": 1797661818.1876578,
+   "last_tail": "",
+   "ok": true,
+   "publish_error": null,
+   "running": false,
+   "runs": 138
+  }
+ },
+ "generated_at": "2026-12-19T06:33:21Z"
+}
